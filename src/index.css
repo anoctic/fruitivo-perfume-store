@@ -18,6 +18,7 @@
 
 html {
   scroll-behavior: auto;
+  overflow-x: hidden;
 }
 
 html.lenis,
@@ -39,6 +40,8 @@ body {
   background: #0f0f0f;
   overflow-x: hidden;
   padding-bottom: 46px;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
 }
 
 h1,
